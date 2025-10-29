@@ -1,0 +1,93 @@
+.signatureCard {
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto; 
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+  text-align: center;
+  background-color: #fff;
+  transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 400px;
+  overflow: visible;;
+
+  
+
+  &:hover {
+    box-shadow: 0 6px 15px rgb(0 0 0 / 0.2);
+  }
+
+  h3 {
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #111;
+  }
+
+  .price {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+    color: #2563eb;
+    font-weight: 700;
+  }
+
+.signatureImage {
+  margin: 0.5rem auto;
+  width: auto;
+  height: 160px;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    text-align: left;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+      color: #444;
+
+      &::before {
+        content: "✔️";
+      }
+    }
+  }
+
+  button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.2s ease;
+
+    &:hover:not(:disabled) {
+      background-color: #1e40af;
+    }
+
+    &:disabled {
+      background-color: #9ca3af;
+      cursor: not-allowed;
+    }
+  }
+
+  .expirationDate {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 0.5rem;
+  }
+}

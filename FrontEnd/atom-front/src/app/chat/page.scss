@@ -1,0 +1,79 @@
+.menu-toggle-btn {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 1100;
+  background: rgb(13, 58, 206);
+  border: none;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:focus {
+    outline: 2px solid #fff;
+  }
+}
+
+.logout-btn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 1100;
+  background: rgb(220, 53, 69);
+  border: none;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background: rgb(200, 45, 60);
+  }
+
+  &:focus {
+    outline: 2px solid #fff;
+  }
+}
+
+.content.chat {
+  position: relative;  
+  padding: 24px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  gap: 20px;
+
+  img {
+    max-width: 400px;
+    display: block;
+  }
+
+  button {
+    position: absolute;
+    right: 50px;
+    top: 60%;
+    transform: translateY(-50%);
+    padding: 0.4rem;
+    border-radius: 50%;
+    background-color: rgb(13, 58, 206);
+    color: white;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &:disabled {
+      opacity: 0.2;
+    }
+  }
+}
